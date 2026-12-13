@@ -1,16 +1,50 @@
-# React + Vite
+# 🚀 CodeCraft — Web Design & Development Agency Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive web agency and business website built to showcase web development, UI/UX design, and digital solutions. Designed with clean layouts, clear service offerings, and smooth cross-device performance.
 
-Currently, two official plugins are available:
+🔗 **Live Website:** [https://codecraft-agency.netlify.app/](https://codecraft-agency.netlify.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Key Features
+- **Modern Agency UI:** Clean, structured layout tailored for digital services and client conversion.
+- **Fully Responsive Design:** Seamless browsing experience across desktop, tablet, and mobile screens.
+- **Services Showcase:** Clear presentation of core web design, frontend development, and website solutions.
+- **Interactive Navigation & Sections:** Smooth user flow guiding visitors from overview to contact/inquiry.
+- **Fast & Lightweight Performance:** Optimized frontend assets deployed on Netlify for quick load times.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+) / React & Tailwind CSS *(jo use kiya ho woh rakhein)*
+- **Deployment & Hosting:** Netlify
+- **Version Control:** Git & GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Getting Started (Run Locally)
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+   ```
+2. **Navigate to the project folder:**
+   ```bash
+   cd your-repo-name
+   ```
+3. **Open or Run the Project:**
+   - If built with **Vite / React**:
+     ```bash
+     npm install
+     npm run dev
+     ```
+   - If built with **HTML / CSS / JS**:
+     Open `index.html` directly in your browser or use VS Code Live Server.
+
+---
+
+## 👨‍💻 Author
+**Muhammad Muneeb Khan**  
+- LinkedIn: https://www.linkedin.com/in/muneebkhan-dev  
+- GitHub: https://github.com/muneebkhan-dev  
+- Live Site: [CodeCraft](https://codecraft-agency.netlify.app/)
